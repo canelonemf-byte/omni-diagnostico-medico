@@ -46,4 +46,4 @@ Archivos Python principales (revisar cada uno antes de ejecutar):
 
 ## Licencia
 
-Ver archivo `LICENSE` (o `LICENSE.md`) en la raíz. Documentación bajo CC BY 4.0 cuando aplique; código habitualmente MIT, salvo indicación contraria.
+Este repositorio está licenciado bajo **Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)**, tal como se declara en el archivo [`LICENSE`](LICENSE).
